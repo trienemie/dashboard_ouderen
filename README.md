@@ -69,6 +69,7 @@ variabele werd aangegeven of deze informatie bevat over ouderen:
 
 Dit resulteerde in een overzichtstabel met alle variabelen waarover de stad beschikt
 met betrekking tot ouderen: **686 variabelen**. 
-  
-Op basis van deze tabel kan een verdere selectie worden gemaakt van de meest relevante indicatoren voor het dashboard.
 
+### STAP 6 — Verdere selectie
+  
+De verdere selectie van relevante variabelen gebeurde op basis van een korte literatuurstudie, relevante indicatoren die werden besproken tijdens interviews met stakeholders of tijdens gesprekken met LUCAS (KuLeuven), Vlaams Instituut Kwaliteit van Zorg en het Zorgbedrijf of werden aangegeven als relevant door de dienst gezondheid van de stad Antwerpen. 
